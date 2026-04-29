@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Poonam Munde Portfolio</title>
+
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header>
+<nav>
+<h1>Poonam Munde</h1>
+
+<ul>
+<li onclick="scrollToSection('home')">Home</li>
+<li onclick="scrollToSection('about')">About</li>
+<li onclick="scrollToSection('skills')">Skills</li>
+<li onclick="scrollToSection('projects')">Projects</li>
+<li onclick="scrollToSection('achievement')">Achievements</li>
+<li onclick="scrollToSection('education')">Education</li>
+<li onclick="scrollToSection('contact')">Contact</li>
+</ul>
+
+<button id="modeToggle">🌙</button>
+</nav>
+</header>
+
+<!-- HOME -->
+<section id="home" class="home">
+
+<div class="profile-container">
+    <img src="poonam.jpg" class="profile">
+</div>
+
+<h1 id="typing"></h1>
+<p>ENTC Engineering Student</p>
+<p>MIT Academy of Engineering, Alandi, Pune</p>
+<p>Passionate about Electronics | Embedded Systems | Innovation</p>
+
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="reveal">
+<h2>About Me</h2>
+<p>
+ENTC student passionate about electronics and real-world problem solving.
+</p>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="reveal">
+<h2>Skills</h2>
+
+<div class="skill">
+<p>C Language</p>
+<div class="bar"><div style="width:80%"></div></div>
+</div>
+
+<div class="skill">
+<p>C++</p>
+<div class="bar"><div style="width:85%"></div></div>
+</div>
+
+<div class="skill">
+<p>Python</p>
+<div class="bar"><div style="width:75%"></div></div>
+</div>
+
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="reveal">
+<h2>Projects</h2>
+<div class="grid">
+
+<div class="card">
+<h3>Stress Triggered Aroma Therapy Device</h3>
+<p>Detects stress and releases aroma automatically.</p>
+</div>
+
+<div class="card">
+<h3>Drone Flower Dropping Mechanism</h3>
+<p>Servo-based controlled flower dropping system.</p>
+</div>
+
+<div class="card">
+<h3>Smart Candle Diya</h3>
+<p>Electronic diya system for safety and automation.</p>
+</div>
+
+</div>
+</section>
+
+<!-- ACHIEVEMENTS -->
+<section id="achievement" class="reveal">
+<h2>Achievements</h2>
+<div class="grid">
+<div class="card">Completed Prompt Engineering Training</div>
+<div class="card">Worked on Hardware-Based Projects</div>
+<div class="card">Technical Workshops Participation</div>
+</div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education" class="reveal">
+<h2>Education</h2>
+<div class="grid">
+
+<div class="card edu">
+<h3>10th</h3>
+<p>82.50%</p>
+</div>
+
+<div class="card edu">
+<h3>12th</h3>
+<p>70.17%</p>
+</div>
+
+<div class="card edu">
+<h3>CET</h3>
+<p>86 Percentile</p>
+</div>
+
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="reveal contact">
+<h2>Contact</h2>
+<input placeholder="Name">
+<input placeholder="Email">
+<textarea placeholder="Message"></textarea>
+<button>Send</button>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
